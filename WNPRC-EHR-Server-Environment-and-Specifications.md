@@ -1,5 +1,5 @@
 Postgres version = 11  
 
-LabKey version = 21.3
+LabKey version = 21.11
 
-Git Branch = wnprc21.3-SNAPSHOT
+Git Branch = release21.11-SNAPSHOT
